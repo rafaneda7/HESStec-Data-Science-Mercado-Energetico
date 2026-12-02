@@ -1,0 +1,1470 @@
+{
+  "fuente": "https://sede.idae.gob.es/sites/default/files/documentos/2024/almacenamiento/_388_resolucion_definitiva.pdf",
+  "fecha_consulta": "2026-12-02",
+  "n": 35,
+  "n_train": 28,
+  "n_test": 7,
+  "grupos": 17,
+  "grupos_train": 13,
+  "grupos_test": 4,
+  "semilla_particion": 46,
+  "folds": 4,
+  "totales": {
+    "coste": 706945721.1600001,
+    "potencia": 690.2,
+    "capacidad": 2820.01,
+    "ayuda": 149999999.69999996
+  },
+  "diccionario": [
+    {
+      "variable": "expediente",
+      "significado": "Identificador oficial",
+      "uso": "Trazabilidad; excluido de X"
+    },
+    {
+      "variable": "grupo_beneficiario",
+      "significado": "Etiqueta anónima",
+      "uso": "Solo agrupación"
+    },
+    {
+      "variable": "grupo_validacion",
+      "significado": "Componente conexo",
+      "uso": "Solo partición"
+    },
+    {
+      "variable": "provincia",
+      "significado": "Localización normalizada",
+      "uso": "Categórica candidata"
+    },
+    {
+      "variable": "potencia_mw",
+      "significado": "Potencia nominal, MW",
+      "uso": "Numérica candidata"
+    },
+    {
+      "variable": "capacidad_mwh",
+      "significado": "Capacidad, MWh",
+      "uso": "Numérica candidata"
+    },
+    {
+      "variable": "coste_eur",
+      "significado": "Coste subvencionable, euros",
+      "uso": "Objetivo"
+    },
+    {
+      "variable": "ayuda_eur",
+      "significado": "Ayuda publicada, euros",
+      "uso": "Excluida por fuga"
+    },
+    {
+      "variable": "pagina",
+      "significado": "Página impresa de resolución",
+      "uso": "Trazabilidad"
+    },
+    {
+      "variable": "duracion_h",
+      "significado": "Capacidad/potencia, horas",
+      "uso": "Derivada sin objetivo"
+    },
+    {
+      "variable": "isla",
+      "significado": "Provincia insular o no",
+      "uso": "Derivada sin objetivo"
+    }
+  ],
+  "calidad": [
+    {
+      "variable": "expediente",
+      "tipo": "object",
+      "nulos": 0,
+      "cardinalidad": 35
+    },
+    {
+      "variable": "grupo_beneficiario",
+      "tipo": "object",
+      "nulos": 0,
+      "cardinalidad": 27
+    },
+    {
+      "variable": "grupo_validacion",
+      "tipo": "object",
+      "nulos": 0,
+      "cardinalidad": 17
+    },
+    {
+      "variable": "provincia",
+      "tipo": "object",
+      "nulos": 0,
+      "cardinalidad": 12
+    },
+    {
+      "variable": "potencia_mw",
+      "tipo": "float64",
+      "nulos": 0,
+      "cardinalidad": 16
+    },
+    {
+      "variable": "capacidad_mwh",
+      "tipo": "float64",
+      "nulos": 0,
+      "cardinalidad": 22
+    },
+    {
+      "variable": "coste_eur",
+      "tipo": "float64",
+      "nulos": 0,
+      "cardinalidad": 31
+    },
+    {
+      "variable": "ayuda_eur",
+      "tipo": "float64",
+      "nulos": 0,
+      "cardinalidad": 34
+    },
+    {
+      "variable": "pagina",
+      "tipo": "int64",
+      "nulos": 0,
+      "cardinalidad": 2
+    }
+  ],
+  "eda": {
+    "estadistica": [
+      {
+        "variable": "potencia_mw",
+        "count": 28.0,
+        "mean": 18.553928571429,
+        "std": 21.104966650721,
+        "min": 5.0,
+        "5%": 5.0,
+        "25%": 5.0,
+        "50%": 10.0,
+        "75%": 20.0,
+        "95%": 49.9055,
+        "max": 97.0,
+        "asimetria": 2.361928731924,
+        "curtosis": 6.284905086492
+      },
+      {
+        "variable": "capacidad_mwh",
+        "count": 28.0,
+        "mean": 76.159285714286,
+        "std": 86.051314231407,
+        "min": 20.0,
+        "5%": 20.2555,
+        "25%": 22.36,
+        "50%": 43.01,
+        "75%": 81.2,
+        "95%": 199.846,
+        "max": 403.43,
+        "asimetria": 2.470840687763,
+        "curtosis": 7.038225089686
+      },
+      {
+        "variable": "duracion_h",
+        "count": 28.0,
+        "mean": 4.189394772586,
+        "std": 0.192901814975,
+        "min": 4.0,
+        "5%": 4.0,
+        "25%": 4.016455663024,
+        "50%": 4.129,
+        "75%": 4.472,
+        "95%": 4.472,
+        "max": 4.473,
+        "asimetria": 0.665836274182,
+        "curtosis": -1.292804622918
+      },
+      {
+        "variable": "coste_eur",
+        "count": 28.0,
+        "mean": 19622088.296785716,
+        "std": 20582353.781568665,
+        "min": 5178681.72,
+        "5%": 5411073.159,
+        "25%": 6502740.175,
+        "50%": 12552097.55,
+        "75%": 20130574.985,
+        "95%": 53153131.32349999,
+        "max": 96344256.0,
+        "asimetria": 2.377297261588,
+        "curtosis": 6.441539229497
+      }
+    ],
+    "correlaciones": [
+      {
+        "variable": "potencia_mw",
+        "pearson": 0.991720412926,
+        "spearman": 0.955502074367
+      },
+      {
+        "variable": "capacidad_mwh",
+        "pearson": 0.99135614201,
+        "spearman": 0.944213791697
+      },
+      {
+        "variable": "duracion_h",
+        "pearson": -0.407805085459,
+        "spearman": -0.522539768436
+      }
+    ],
+    "grupos": [
+      {
+        "provincia": "ASTURIAS",
+        "size": 10,
+        "median": 14460496.2,
+        "min": 5178681.72,
+        "max": 50167673.27
+      },
+      {
+        "provincia": "LAS PALMAS",
+        "size": 4,
+        "median": 6591830.72,
+        "min": 6591830.72,
+        "max": 10696984.76
+      },
+      {
+        "provincia": "BIZKAIA",
+        "size": 3,
+        "median": 22669041.86,
+        "min": 17484301.58,
+        "max": 22687699.58
+      },
+      {
+        "provincia": "CANTABRIA",
+        "size": 3,
+        "median": 39398655.98,
+        "min": 12519870.42,
+        "max": 54760685.66
+      },
+      {
+        "provincia": "VALENCIA",
+        "size": 2,
+        "median": 6024269.220000001,
+        "min": 5820065.86,
+        "max": 6228472.58
+      },
+      {
+        "provincia": "GIRONA",
+        "size": 1,
+        "median": 96344256.0,
+        "min": 96344256.0,
+        "max": 96344256.0
+      },
+      {
+        "provincia": "GIPUZKOA",
+        "size": 1,
+        "median": 6214746.31,
+        "min": 6214746.31,
+        "max": 6214746.31
+      },
+      {
+        "provincia": "ILLES BALEARS",
+        "size": 1,
+        "median": 18743740.0,
+        "min": 18743740.0,
+        "max": 18743740.0
+      },
+      {
+        "provincia": "MÁLAGA",
+        "size": 1,
+        "median": 6228472.58,
+        "min": 6228472.58,
+        "max": 6228472.58
+      },
+      {
+        "provincia": "PONTEVEDRA",
+        "size": 1,
+        "median": 6651350.0,
+        "min": 6651350.0,
+        "max": 6651350.0
+      },
+      {
+        "provincia": "SANTA CRUZ DE TENERIFE",
+        "size": 1,
+        "median": 12542317.46,
+        "min": 12542317.46,
+        "max": 12542317.46
+      }
+    ],
+    "train": [
+      {
+        "potencia_mw": 48.0,
+        "capacidad_mwh": 192.0,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.0,
+        "isla": "Península",
+        "coste_eur": 50167673.27
+      },
+      {
+        "potencia_mw": 10.0,
+        "capacidad_mwh": 41.29,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.129,
+        "isla": "Península",
+        "coste_eur": 12561877.64
+      },
+      {
+        "potencia_mw": 49.73,
+        "capacidad_mwh": 199.56,
+        "provincia": "CANTABRIA",
+        "duracion_h": 4.012869495274,
+        "isla": "Península",
+        "coste_eur": 54760685.66
+      },
+      {
+        "potencia_mw": 44.32,
+        "capacidad_mwh": 177.7,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.009476534296,
+        "isla": "Península",
+        "coste_eur": 45628058.69
+      },
+      {
+        "potencia_mw": 14.73,
+        "capacidad_mwh": 59.18,
+        "provincia": "BIZKAIA",
+        "duracion_h": 4.017651052274,
+        "isla": "Península",
+        "coste_eur": 17484301.58
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 20.73,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.146,
+        "isla": "Península",
+        "coste_eur": 5178681.72
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 20.0,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.0,
+        "isla": "Península",
+        "coste_eur": 5190846.32
+      },
+      {
+        "potencia_mw": 20.0,
+        "capacidad_mwh": 81.2,
+        "provincia": "BIZKAIA",
+        "duracion_h": 4.06,
+        "isla": "Península",
+        "coste_eur": 22687699.58
+      },
+      {
+        "potencia_mw": 15.0,
+        "capacidad_mwh": 62.21,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.147333333333,
+        "isla": "Península",
+        "coste_eur": 13495447.9
+      },
+      {
+        "potencia_mw": 20.0,
+        "capacidad_mwh": 81.2,
+        "provincia": "BIZKAIA",
+        "duracion_h": 4.06,
+        "isla": "Península",
+        "coste_eur": 22669041.86
+      },
+      {
+        "potencia_mw": 50.0,
+        "capacidad_mwh": 200.0,
+        "provincia": "CANTABRIA",
+        "duracion_h": 4.0,
+        "isla": "Península",
+        "coste_eur": 39398655.98
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 22.36,
+        "provincia": "LAS PALMAS",
+        "duracion_h": 4.472,
+        "isla": "Insular",
+        "coste_eur": 6591830.72
+      },
+      {
+        "potencia_mw": 10.0,
+        "capacidad_mwh": 41.29,
+        "provincia": "SANTA CRUZ DE TENERIFE",
+        "duracion_h": 4.129,
+        "isla": "Insular",
+        "coste_eur": 12542317.46
+      },
+      {
+        "potencia_mw": 16.0,
+        "capacidad_mwh": 68.16,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.26,
+        "isla": "Península",
+        "coste_eur": 15425544.5
+      },
+      {
+        "potencia_mw": 10.0,
+        "capacidad_mwh": 41.29,
+        "provincia": "CANTABRIA",
+        "duracion_h": 4.129,
+        "isla": "Península",
+        "coste_eur": 12519870.42
+      },
+      {
+        "potencia_mw": 14.73,
+        "capacidad_mwh": 59.18,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.017651052274,
+        "isla": "Península",
+        "coste_eur": 17484301.58
+      },
+      {
+        "potencia_mw": 15.0,
+        "capacidad_mwh": 60.0,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.0,
+        "isla": "Península",
+        "coste_eur": 19284419.36
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 22.36,
+        "provincia": "ASTURIAS",
+        "duracion_h": 4.472,
+        "isla": "Península",
+        "coste_eur": 6235468.54
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 22.36,
+        "provincia": "VALENCIA",
+        "duracion_h": 4.472,
+        "isla": "Península",
+        "coste_eur": 6228472.58
+      },
+      {
+        "potencia_mw": 10.0,
+        "capacidad_mwh": 44.73,
+        "provincia": "LAS PALMAS",
+        "duracion_h": 4.473,
+        "isla": "Insular",
+        "coste_eur": 10696984.76
+      },
+      {
+        "potencia_mw": 97.0,
+        "capacidad_mwh": 403.43,
+        "provincia": "GIRONA",
+        "duracion_h": 4.159072164948,
+        "isla": "Península",
+        "coste_eur": 96344256.0
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 22.36,
+        "provincia": "GIPUZKOA",
+        "duracion_h": 4.472,
+        "isla": "Península",
+        "coste_eur": 6214746.31
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 22.36,
+        "provincia": "MÁLAGA",
+        "duracion_h": 4.472,
+        "isla": "Península",
+        "coste_eur": 6228472.58
+      },
+      {
+        "potencia_mw": 20.0,
+        "capacidad_mwh": 82.06,
+        "provincia": "ILLES BALEARS",
+        "duracion_h": 4.103,
+        "isla": "Insular",
+        "coste_eur": 18743740.0
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 20.73,
+        "provincia": "VALENCIA",
+        "duracion_h": 4.146,
+        "isla": "Península",
+        "coste_eur": 5820065.86
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 20.0,
+        "provincia": "PONTEVEDRA",
+        "duracion_h": 4.0,
+        "isla": "Península",
+        "coste_eur": 6651350.0
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 22.36,
+        "provincia": "LAS PALMAS",
+        "duracion_h": 4.472,
+        "isla": "Insular",
+        "coste_eur": 6591830.72
+      },
+      {
+        "potencia_mw": 5.0,
+        "capacidad_mwh": 22.36,
+        "provincia": "LAS PALMAS",
+        "duracion_h": 4.472,
+        "isla": "Insular",
+        "coste_eur": 6591830.72
+      }
+    ],
+    "cluster": [
+      {
+        "k": 2,
+        "inercia": 17.126697111212,
+        "silhouette": 0.615838225992
+      },
+      {
+        "k": 3,
+        "inercia": 3.46655485361,
+        "silhouette": 0.783715943822
+      },
+      {
+        "k": 4,
+        "inercia": 1.686992895223,
+        "silhouette": 0.821585593419
+      },
+      {
+        "k": 5,
+        "inercia": 0.489734875246,
+        "silhouette": 0.820102503971
+      },
+      {
+        "k": 6,
+        "inercia": 0.089084306623,
+        "silhouette": 0.87964884603
+      }
+    ],
+    "correlacion_matriz": {
+      "potencia_mw": {
+        "potencia_mw": 1.0,
+        "capacidad_mwh": 0.9995974692759304,
+        "duracion_h": -0.4000333462665532,
+        "coste_eur": 0.9917204129255592
+      },
+      "capacidad_mwh": {
+        "potencia_mw": 0.9995974692759304,
+        "capacidad_mwh": 1.0,
+        "duracion_h": -0.38200806735775217,
+        "coste_eur": 0.9913561420104798
+      },
+      "duracion_h": {
+        "potencia_mw": -0.4000333462665532,
+        "capacidad_mwh": -0.38200806735775217,
+        "duracion_h": 1.0,
+        "coste_eur": -0.40780508545863564
+      },
+      "coste_eur": {
+        "potencia_mw": 0.9917204129255592,
+        "capacidad_mwh": 0.9913561420104798,
+        "duracion_h": -0.40780508545863564,
+        "coste_eur": 1.0
+      }
+    },
+    "asimetria": 2.37729726158801,
+    "asimetria_log": 0.7245527837781348,
+    "outliers_iqr": 4,
+    "histograma": [
+      {
+        "desde": 5178681.72,
+        "hasta": 16574378.504999999,
+        "n": 17
+      },
+      {
+        "desde": 16574378.504999999,
+        "hasta": 27970075.29,
+        "n": 6
+      },
+      {
+        "desde": 27970075.29,
+        "hasta": 39365772.075,
+        "n": 0
+      },
+      {
+        "desde": 39365772.075,
+        "hasta": 50761468.86,
+        "n": 3
+      },
+      {
+        "desde": 50761468.86,
+        "hasta": 62157165.644999996,
+        "n": 1
+      },
+      {
+        "desde": 62157165.644999996,
+        "hasta": 73552862.43,
+        "n": 0
+      },
+      {
+        "desde": 73552862.43,
+        "hasta": 84948559.215,
+        "n": 0
+      },
+      {
+        "desde": 84948559.215,
+        "hasta": 96344256.0,
+        "n": 1
+      }
+    ]
+  },
+  "escalado_cv": [
+    {
+      "modelo": "Lineal",
+      "escalado": "Sin escalado",
+      "mae": 4952190.639001241,
+      "mae_sd": 2529397.4212144213,
+      "politica": "StandardScaler"
+    },
+    {
+      "modelo": "Lineal",
+      "escalado": "StandardScaler",
+      "mae": 4952190.639000986,
+      "mae_sd": 2529397.4212139067,
+      "politica": "StandardScaler"
+    },
+    {
+      "modelo": "Ridge",
+      "escalado": "Sin escalado",
+      "mae": 2272821.484840699,
+      "mae_sd": 1365922.1637792734,
+      "politica": "StandardScaler"
+    },
+    {
+      "modelo": "Ridge",
+      "escalado": "StandardScaler",
+      "mae": 3368865.074711552,
+      "mae_sd": 912089.2851900117,
+      "politica": "StandardScaler"
+    },
+    {
+      "modelo": "Árbol",
+      "escalado": "Sin escalado",
+      "mae": 5997787.0425144555,
+      "mae_sd": 4548505.006189152,
+      "politica": "Sin escalado"
+    },
+    {
+      "modelo": "Árbol",
+      "escalado": "StandardScaler",
+      "mae": 5997787.0425144555,
+      "mae_sd": 4548505.006189152,
+      "politica": "Sin escalado"
+    },
+    {
+      "modelo": "Random Forest",
+      "escalado": "Sin escalado",
+      "mae": 5083284.700149385,
+      "mae_sd": 4458682.753582713,
+      "politica": "Sin escalado"
+    },
+    {
+      "modelo": "Random Forest",
+      "escalado": "StandardScaler",
+      "mae": 5101129.631404346,
+      "mae_sd": 4453946.9225874515,
+      "politica": "Sin escalado"
+    },
+    {
+      "modelo": "XGBoost",
+      "escalado": "Sin escalado",
+      "mae": 6760522.1384375,
+      "mae_sd": 7018204.852028847,
+      "politica": "Sin escalado"
+    },
+    {
+      "modelo": "XGBoost",
+      "escalado": "StandardScaler",
+      "mae": 6760522.1384375,
+      "mae_sd": 7018204.852028847,
+      "politica": "Sin escalado"
+    }
+  ],
+  "inicial": [
+    {
+      "modelo": "Baseline €/MWh",
+      "escala": "original",
+      "mae": 2440170.8115278156,
+      "mae_sd": 1763397.0517671949,
+      "rmse": 4044712.158957326,
+      "r2": 0.87747599126,
+      "mape_pct": 9.753076232622,
+      "fit_s": 0.000316739082,
+      "score_s": 0.000856101513
+    },
+    {
+      "modelo": "Ridge",
+      "escala": "original",
+      "mae": 3368865.074711552,
+      "mae_sd": 912089.2851900117,
+      "rmse": 3996133.95609284,
+      "r2": -0.104145377626,
+      "mape_pct": 28.029309103443,
+      "fit_s": 0.006197154522,
+      "score_s": 0.005484938622
+    },
+    {
+      "modelo": "Random Forest",
+      "escala": "log1p",
+      "mae": 4763528.911271255,
+      "mae_sd": 5606614.0655517895,
+      "rmse": 8270534.631017385,
+      "r2": 0.678206739912,
+      "mape_pct": 16.271679995722,
+      "fit_s": 0.037627995014,
+      "score_s": 0.007999241352
+    },
+    {
+      "modelo": "Lineal",
+      "escala": "original",
+      "mae": 4952190.639000986,
+      "mae_sd": 2529397.4212139067,
+      "rmse": 5908449.449647416,
+      "r2": -7.363102881445,
+      "mape_pct": 51.653035955229,
+      "fit_s": 0.006261646748,
+      "score_s": 0.004284083843
+    },
+    {
+      "modelo": "Random Forest",
+      "escala": "original",
+      "mae": 5083284.700149385,
+      "mae_sd": 4458682.753582713,
+      "rmse": 8865786.934676874,
+      "r2": 0.681011834267,
+      "mape_pct": 21.524608986256,
+      "fit_s": 0.038392543793,
+      "score_s": 0.017763316631
+    },
+    {
+      "modelo": "Árbol",
+      "escala": "log1p",
+      "mae": 5530706.313205762,
+      "mae_sd": 4415616.16121189,
+      "rmse": 9134492.905201456,
+      "r2": 0.58896969786,
+      "mape_pct": 19.539769077575,
+      "fit_s": 0.007166147232,
+      "score_s": 0.00442969799
+    },
+    {
+      "modelo": "Árbol",
+      "escala": "original",
+      "mae": 5997787.0425144555,
+      "mae_sd": 4548505.006189152,
+      "rmse": 9927401.332379239,
+      "r2": 0.522991147775,
+      "mape_pct": 21.023033300496,
+      "fit_s": 0.005908310413,
+      "score_s": 0.004154980183
+    },
+    {
+      "modelo": "XGBoost",
+      "escala": "log1p",
+      "mae": 6629959.4344494045,
+      "mae_sd": 7492126.536112342,
+      "rmse": 10106376.113676082,
+      "r2": 0.595298695631,
+      "mape_pct": 23.71101042319,
+      "fit_s": 0.010432839394,
+      "score_s": 0.005600035191
+    },
+    {
+      "modelo": "XGBoost",
+      "escala": "original",
+      "mae": 6760522.1384375,
+      "mae_sd": 7018204.852028847,
+      "rmse": 9715496.159286743,
+      "r2": 0.656917328292,
+      "mape_pct": 28.595017777987,
+      "fit_s": 0.011192142963,
+      "score_s": 0.004941105843
+    },
+    {
+      "modelo": "Ridge",
+      "escala": "log1p",
+      "mae": 15605566.901456546,
+      "mae_sd": 22704097.418343134,
+      "rmse": 30995287.17512416,
+      "r2": -2.905845254427,
+      "mape_pct": 46.153880684603,
+      "fit_s": 0.00917160511,
+      "score_s": 0.005010962486
+    },
+    {
+      "modelo": "Baseline mediana",
+      "escala": "original",
+      "mae": 16593669.363854166,
+      "mae_sd": 8305490.934678187,
+      "rmse": 22333260.027580023,
+      "r2": -14.112496668086,
+      "mape_pct": 93.70478099228,
+      "fit_s": 0.000622749329,
+      "score_s": 0.000926077366
+    },
+    {
+      "modelo": "Lineal",
+      "escala": "log1p",
+      "mae": 106382302.50157845,
+      "mae_sd": 202384760.12068412,
+      "rmse": 252193340.3447201,
+      "r2": -310.176770878918,
+      "mape_pct": 149.346364110312,
+      "fit_s": 0.00726634264,
+      "score_s": 0.004529595375
+    }
+  ],
+  "finalistas": [
+    {
+      "modelo": "Ridge",
+      "escala": "original",
+      "mae": 3338012.8425984355,
+      "mae_sd": 1037847.4460641213,
+      "rmse": 4030425.556348214,
+      "r2": 0.348427857636,
+      "mape_pct": 26.063280077113,
+      "fit_s": 0.006781518459,
+      "score_s": 0.00487601757,
+      "mae_inicial": 3368865.074711552,
+      "parametros": "{\"alpha\": 2.465832945854912}",
+      "prediccion_5_ms": 3.280075099974
+    },
+    {
+      "modelo": "Random Forest",
+      "escala": "log1p",
+      "mae": 4726653.579842568,
+      "mae_sd": 5419192.1693268325,
+      "rmse": 8150527.942339869,
+      "r2": 0.678162287652,
+      "mape_pct": 16.584834475651,
+      "fit_s": 0.060363590717,
+      "score_s": 0.010021984577,
+      "mae_inicial": 4763528.911271255,
+      "parametros": "{\"n_estimators\": 80, \"max_depth\": 4, \"min_samples_leaf\": 2, \"max_features\": 0.9849549260809971}",
+      "prediccion_5_ms": 6.896597600007
+    },
+    {
+      "modelo": "Lineal",
+      "escala": "original",
+      "mae": 4952190.639000986,
+      "mae_sd": 2529397.4212139067,
+      "rmse": 5908449.449647416,
+      "r2": -7.363102881445,
+      "mape_pct": 51.653035955229,
+      "fit_s": 0.00785857439,
+      "score_s": 0.005042493343,
+      "mae_inicial": 4952190.639000986,
+      "parametros": "{}",
+      "prediccion_5_ms": 3.496169799928
+    }
+  ],
+  "optuna": [
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 1,
+      "mae": 3669496.142244118
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 2,
+      "mae": 8841170.989014948
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 3,
+      "mae": 3338012.8425984355
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 4,
+      "mae": 3463113.9375103135
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 5,
+      "mae": 3907710.173033452
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 6,
+      "mae": 3907759.304687133
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 7,
+      "mae": 4178813.9846285833
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 8,
+      "mae": 4933765.63524978
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 9,
+      "mae": 3459387.3533755327
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 10,
+      "mae": 3338131.811143624
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 11,
+      "mae": 3700028.231961159
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 12,
+      "mae": 3363882.420549431
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 13,
+      "mae": 3343569.1106113694
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 14,
+      "mae": 3612936.0573294386
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 15,
+      "mae": 3519872.5772997206
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 16,
+      "mae": 3366393.6585940616
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 17,
+      "mae": 9482936.810075069
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 18,
+      "mae": 3613449.2493487503
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 19,
+      "mae": 3950648.4123780043
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Ridge",
+      "trial": 20,
+      "mae": 3531258.459224508
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 1,
+      "mae": 8150574.371200364
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 2,
+      "mae": 5012691.064576787
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 3,
+      "mae": 4726653.579842568
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 4,
+      "mae": 5487647.923141749
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 5,
+      "mae": 6425166.2035359405
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 6,
+      "mae": 6478879.447379453
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 7,
+      "mae": 4953275.878242144
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 8,
+      "mae": 8436697.207524616
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 9,
+      "mae": 9104016.94834727
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 10,
+      "mae": 8176560.087168398
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 11,
+      "mae": 6224825.763900915
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 12,
+      "mae": 4824504.730717472
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 13,
+      "mae": 4863926.087511381
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 14,
+      "mae": 4962721.787535505
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 15,
+      "mae": 6130811.350465953
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 16,
+      "mae": 8983827.533110429
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 17,
+      "mae": 4878629.467951842
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 18,
+      "mae": 6794712.323007095
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 19,
+      "mae": 4873337.484333632
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Random Forest",
+      "trial": 20,
+      "mae": 6224825.763900915
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Lineal",
+      "trial": 1,
+      "mae": 6656965.67292065
+    },
+    {
+      "etapa": "Inicial",
+      "modelo": "Lineal",
+      "trial": 2,
+      "mae": 4952190.639000986
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 1,
+      "mae": 2071154.393696973
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 2,
+      "mae": 9313895.645597152
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 3,
+      "mae": 2625158.495026851
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 4,
+      "mae": 2124606.4084702744
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 5,
+      "mae": 2202969.916751503
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 6,
+      "mae": 2202984.200133465
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 7,
+      "mae": 2239302.329502779
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 8,
+      "mae": 5285769.190735511
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 9,
+      "mae": 2127159.062469735
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 10,
+      "mae": 2450488.6566429026
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 11,
+      "mae": 2071166.823804995
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 12,
+      "mae": 2070603.3284588605
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 13,
+      "mae": 2075974.2341073994
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 14,
+      "mae": 2067112.5458121884
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 15,
+      "mae": 2067007.049828189
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 16,
+      "mae": 2072669.0817235806
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 17,
+      "mae": 2118370.887525186
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 18,
+      "mae": 2065275.3428062908
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 19,
+      "mae": 2087450.6778761037
+    },
+    {
+      "etapa": "Definitiva",
+      "modelo": "Ridge",
+      "trial": 20,
+      "mae": 2561009.0901565626
+    }
+  ],
+  "seleccion": [
+    {
+      "modelo": "Ridge",
+      "escala": "original",
+      "mae": 2625158.495026851,
+      "mae_sd": 859446.9727242056,
+      "rmse": 3140863.8062502677,
+      "r2": 0.709743501127,
+      "mape_pct": 18.231768238247,
+      "fit_s": 0.007709026337,
+      "score_s": 0.005403339863,
+      "subconjunto": "Tamaño e isla",
+      "variables": 3,
+      "columnas": "[\"potencia_mw\", \"capacidad_mwh\", \"isla\"]"
+    },
+    {
+      "modelo": "Ridge",
+      "escala": "original",
+      "mae": 2812544.6512307525,
+      "mae_sd": 921695.0531865767,
+      "rmse": 3417482.374237965,
+      "r2": 0.596855930336,
+      "mape_pct": 21.561232632889,
+      "fit_s": 0.007698297501,
+      "score_s": 0.004294514656,
+      "subconjunto": "Tamaño y duración",
+      "variables": 3,
+      "columnas": "[\"potencia_mw\", \"capacidad_mwh\", \"duracion_h\"]"
+    },
+    {
+      "modelo": "Ridge",
+      "escala": "original",
+      "mae": 3212085.5967566827,
+      "mae_sd": 937614.9089213196,
+      "rmse": 3900172.255232702,
+      "r2": 0.348295129187,
+      "mape_pct": 22.680797689073,
+      "fit_s": 0.004695653915,
+      "score_s": 0.003504574299,
+      "subconjunto": "Solo potencia",
+      "variables": 1,
+      "columnas": "[\"potencia_mw\"]"
+    },
+    {
+      "modelo": "Ridge",
+      "escala": "original",
+      "mae": 3292108.3964767247,
+      "mae_sd": 551320.9735803191,
+      "rmse": 3822003.377135887,
+      "r2": -0.014629395402,
+      "mape_pct": 24.729163888021,
+      "fit_s": 0.004584431648,
+      "score_s": 0.003700137138,
+      "subconjunto": "Solo capacidad",
+      "variables": 1,
+      "columnas": "[\"capacidad_mwh\"]"
+    },
+    {
+      "modelo": "Ridge",
+      "escala": "original",
+      "mae": 3338012.8425984355,
+      "mae_sd": 1037847.4460641213,
+      "rmse": 4030425.556348214,
+      "r2": 0.348427857636,
+      "mape_pct": 26.063280077113,
+      "fit_s": 0.008126139641,
+      "score_s": 0.005778670311,
+      "subconjunto": "Todas",
+      "variables": 5,
+      "columnas": "[\"potencia_mw\", \"capacidad_mwh\", \"duracion_h\", \"provincia\", \"isla\"]"
+    }
+  ],
+  "configuracion": {
+    "modelo": "Ridge",
+    "escala": "original",
+    "columnas": [
+      "potencia_mw",
+      "capacidad_mwh",
+      "isla"
+    ],
+    "parametros": {
+      "alpha": 0.052319792315890665
+    },
+    "mae_cv": 2065275.3428062908
+  },
+  "configuracion_regresor": {
+    "modelo": "Ridge",
+    "escala": "original",
+    "columnas": [
+      "potencia_mw",
+      "capacidad_mwh",
+      "isla"
+    ],
+    "parametros": {
+      "alpha": 0.052319792315890665
+    },
+    "mae_cv": 2065275.3428062908
+  },
+  "test": {
+    "mae": 3304149.8395323944,
+    "rmse": 5055908.582183992,
+    "r2": 0.8316226534590718,
+    "mape_pct": 16.165213648401657,
+    "sesgo_residuo": -2673680.551946246
+  },
+  "referencia_test": {
+    "mae": 5099458.679286995,
+    "rmse": 7493420.663937852,
+    "r2": 0.6301331036807833,
+    "mape_pct": 21.851412843332678,
+    "sesgo_residuo": -4871467.379516997
+  },
+  "predicciones": [
+    {
+      "expediente": "PR-INTALMAC-2023-000118",
+      "provincia": "ASTURIAS",
+      "potencia_mw": 26.8,
+      "capacidad_mwh": 108.86,
+      "real_eur": 27241999.24,
+      "estimado_eur": 27587680.63791535,
+      "referencia_eur": 30340443.43298748,
+      "residuo_eur": -345681.39791535214
+    },
+    {
+      "expediente": "PR-INTALMAC-2023-000196",
+      "provincia": "BARCELONA",
+      "potencia_mw": 49.0,
+      "capacidad_mwh": 196.0,
+      "real_eur": 37442360.0,
+      "estimado_eur": 48635500.95159757,
+      "referencia_eur": 54627291.13416816,
+      "residuo_eur": -11193140.951597571
+    },
+    {
+      "expediente": "PR-INTALMAC-2023-000195",
+      "provincia": "BARCELONA",
+      "potencia_mw": 20.0,
+      "capacidad_mwh": 80.0,
+      "real_eur": 13984491.62,
+      "estimado_eur": 20916001.75761223,
+      "referencia_eur": 22296853.52415027,
+      "residuo_eur": -6931510.137612229
+    },
+    {
+      "expediente": "PR-INTALMAC-2023-000115",
+      "provincia": "ASTURIAS",
+      "potencia_mw": 12.24,
+      "capacidad_mwh": 49.25,
+      "real_eur": 12203518.51,
+      "estimado_eur": 13528682.816099321,
+      "referencia_eur": 13726500.45080501,
+      "residuo_eur": -1325164.3060993217
+    },
+    {
+      "expediente": "PR-INTALMAC-2023-000116",
+      "provincia": "ASTURIAS",
+      "potencia_mw": 9.18,
+      "capacidad_mwh": 37.15,
+      "real_eur": 9491388.63,
+      "estimado_eur": 10618298.206950769,
+      "referencia_eur": 10354101.355277281,
+      "residuo_eur": -1126909.576950768
+    },
+    {
+      "expediente": "PR-INTALMAC-2023-000121",
+      "provincia": "ASTURIAS",
+      "potencia_mw": 12.24,
+      "capacidad_mwh": 49.25,
+      "real_eur": 14524470.0,
+      "estimado_eur": 13528682.816099321,
+      "referencia_eur": 13726500.45080501,
+      "residuo_eur": 995787.1839006785
+    },
+    {
+      "expediente": "PR-INTALMAC-2023-000117",
+      "provincia": "ASTURIAS",
+      "potencia_mw": 41.23,
+      "capacidad_mwh": 167.04,
+      "real_eur": 42639020.85,
+      "estimado_eur": 41428165.52734916,
+      "referencia_eur": 46555830.15842576,
+      "residuo_eur": 1210855.3226508424
+    }
+  ],
+  "segmentos_test": [
+    {
+      "provincia": "ASTURIAS",
+      "n": 5,
+      "mae": 1000879.5575033926,
+      "sesgo": -118222.55488278418
+    },
+    {
+      "provincia": "BARCELONA",
+      "n": 2,
+      "mae": 9062325.544604901,
+      "sesgo": -9062325.544604901
+    }
+  ],
+  "importancia": [
+    {
+      "variable": "potencia_mw",
+      "mean": 6990514.35097597,
+      "std": 6387122.816959161
+    },
+    {
+      "variable": "capacidad_mwh",
+      "mean": 4199291.14306673,
+      "std": 4361102.450423772
+    },
+    {
+      "variable": "provincia",
+      "mean": -43128.43034648,
+      "std": 81467.62749836525
+    }
+  ],
+  "versiones": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "optuna": "4.8.0",
+    "xgboost": "3.1.3"
+  },
+  "sha256": "b24ed2970fd1b91044a74ac46ed541c23545091bc8dbbf20f730c883341774dd",
+  "conclusiones": {
+    "seleccion": "Modelo seleccionado por validación: Ridge (original); variables: potencia_mw, capacidad_mwh, isla. MAE CV: 2,065 M€. Mejor configuración inicial: Baseline €/MWh (original, 2,440 M€).",
+    "evaluacion": "En 7 proyectos reservados: MAE 3,304 M€, RMSE 5,056 M€, R² 0,832 y MAPE 16,17 %. Referencia física: 5,099 M€. MAE un 35,21 % inferior al de la referencia.",
+    "residuos": "Residuo medio (real − estimado): -2,674 M€; sobreestimación media. Cobertura de prueba: ASTURIAS, BARCELONA. No se atribuye el error a la localización sin evidencia adicional.",
+    "interpretabilidad": "Mayor aumento medio del MAE por permutación: potencia_mw (6,991 M€). Sensibilidad predictiva en validación, no efecto causal.",
+    "negocio": "El error absoluto medio de 3,304 M€ describe la desviación observada. Posible uso: orientar la escala económica de oportunidades comparables, no fijar precios, prometer ahorro ni estimar ventas de HESStec.",
+    "limitaciones": "Muestra de 35 expedientes de una convocatoria, 7 en prueba. La reserva fue visible durante un prototipo previo y la CV se reutilizó para selección. Se requiere validación externa."
+  }
+}

@@ -1,0 +1,11 @@
+modelo,escalado,mae,mae_sd,politica
+Lineal,Sin escalado,4952190.639001241,2529397.4212144213,StandardScaler
+Lineal,StandardScaler,4952190.639000986,2529397.4212139067,StandardScaler
+Ridge,Sin escalado,2272821.484840699,1365922.1637792734,StandardScaler
+Ridge,StandardScaler,3368865.074711552,912089.2851900117,StandardScaler
+Árbol,Sin escalado,5997787.0425144555,4548505.006189152,Sin escalado
+Árbol,StandardScaler,5997787.0425144555,4548505.006189152,Sin escalado
+Random Forest,Sin escalado,5083284.700149385,4458682.753582713,Sin escalado
+Random Forest,StandardScaler,5101129.631404346,4453946.9225874515,Sin escalado
+XGBoost,Sin escalado,6760522.1384375,7018204.852028847,Sin escalado
+XGBoost,StandardScaler,6760522.1384375,7018204.852028847,Sin escalado

@@ -1,0 +1,9 @@
+technology,mw,category
+Solar PV,41660,Generation
+Wind,33274,Generation
+Hydro,17077,Generation
+Solar thermal,2301,Generation
+Other renewable,1326,Generation
+Non-renewable,43493,Generation
+Pumped hydro,3331,Storage
+Batteries,96,Storage
