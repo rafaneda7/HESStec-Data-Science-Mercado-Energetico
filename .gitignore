@@ -10,5 +10,5 @@ __pycache__/
 # Recursos de uso personal
 proyecto/dashboard/assets/logo-personal.png
 
-validacion.md
-auditoria_referencia.md
+/proyecto/documentacion/auditoria_referencia.md
+/proyecto/documentacion/validacion.md
