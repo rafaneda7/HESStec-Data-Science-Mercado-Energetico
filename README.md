@@ -10,7 +10,7 @@ El proyecto combina investigación empresarial, análisis de datos públicos y v
 
 El dashboard reúne la investigación y el análisis en una aplicación HTML interactiva, completamente en español, con una identidad visual inspirada en HESStec.
 
-[**Abrir demo en GitHub Pages**](https://rafaneda7.github.io/HESStec-Data-Science-Mercado-Energetico/) · [**Consultar notebook completo**](notebook_completo.ipynb)
+[**Abrir en GitHub Pages**](https://rafaneda7.github.io/HESStec-Data-Science-Mercado-Energetico/) · [**Consultar notebook completo**](notebook_completo.ipynb)
 
 ![Captura del dashboard HESStec: perfil empresarial, indicadores y navegación](proyecto/resultados/graficos/dashboard_presentacion.png)
 
