@@ -10,7 +10,7 @@ El proyecto combina investigación empresarial, análisis de datos públicos y v
 
 El dashboard reúne la investigación y el análisis en una aplicación HTML interactiva, completamente en español, con una identidad visual inspirada en HESStec.
 
-[**Abrir dashboard HTML**](dashboard.html) · [**Consultar notebook completo**](notebook_completo.ipynb)
+[**Abrir demo en GitHub Pages**](https://rafaneda7.github.io/HESStec-Data-Science-Mercado-Energetico/) · [**Consultar notebook completo**](notebook_completo.ipynb)
 
 ![Captura del dashboard HESStec: perfil empresarial, indicadores y navegación](resultados/graficos/dashboard_presentacion.png)
 
@@ -27,7 +27,7 @@ El dashboard reúne la investigación y el análisis en una aplicación HTML int
 | Estudio de mercado y ahorro | Simulador interactivo de escenarios económicos y rentabilidad. |
 | Conclusiones estratégicas | Interpretación de tendencias y oportunidades de negocio. |
 
-La aplicación incorpora un catálogo de fuentes, exportación de datos, diseño adaptable a diferentes pantallas y selector de modo claro u oscuro. Para visualizarla localmente, abre `dashboard.html` en el navegador; no requiere servicios de pago.
+La aplicación incorpora un catálogo de fuentes, exportación de datos, diseño adaptable a diferentes pantallas y selector de modo claro u oscuro. Para visualizarla localmente, abre `dashboard.html` en el navegador; no requiere servicios de pago. La [guía de despliegue](documentacion/despliegue.md) explica cómo actualizar la versión en GitHub Pages.
 
 ### Base analítica y tecnologías
 
@@ -37,4 +37,4 @@ Las fuentes principales son HESStec, Red Eléctrica, IDAE y MITECO. El catálogo
 
 ---
 
-**Aviso:** proyecto independiente, no oficial y sin afiliación con HESStec. Los escenarios económicos son simulaciones, no presupuestos ni ahorros reales de clientes. Antes de publicar el logotipo, las capturas que lo incorporan, los datos o sus derivados, deben verificarse los derechos de reutilización correspondientes.
+**Aviso:** proyecto independiente, no oficial y sin afiliación con HESStec. Los escenarios económicos son simulaciones, no presupuestos ni ahorros reales de clientes. Esta edición no incorpora el logotipo oficial. Los derechos de reutilización de datos y derivados deben verificarse antes de publicar; la licencia MIT del repositorio no se extiende a contenidos de terceros.

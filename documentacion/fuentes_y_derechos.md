@@ -18,3 +18,7 @@ El [aviso legal de la sede IDAE](https://sede.idae.gob.es/la-sede/aviso-legal) e
 ## Catálogo de fuentes
 
 El HTML contiene un catálogo navegable con referencias heredadas, sus usos específicos y enlaces a las secciones. Se añaden referencias metodológicas de scikit-learn: [escalado](https://scikit-learn.org/stable/auto_examples/preprocessing/plot_scaling_importance.html) y [preprocesamiento](https://scikit-learn.org/stable/modules/preprocessing.html). No se han vuelto a verificar individualmente los enlaces heredados.
+
+
+## Edición GitHub Pages
+Esta edición conserva el análisis, los datos previamente utilizados y los resultados derivados, y omite el logotipo. Es una entrega técnica para revisar antes de subir al repositorio; no constituye autorización de reutilización de datos. El aviso de proyecto independiente permanece visible. La licencia MIT aplica al código propio, no a recursos de terceros.
